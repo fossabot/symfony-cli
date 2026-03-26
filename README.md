@@ -1,3 +1,5 @@
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FFlo-fro%2Fsymfony-cli.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2FFlo-fro%2Fsymfony-cli?ref=badge_shield)
+
 <p align="center"><a href="https://symfony.com" target="_blank">
     <img src="https://symfony.com/logos/symfony_black_02.svg">
 </a></p>
@@ -61,3 +63,7 @@ assets and packages, and they're making it happen!
 [9]: https://www.sigstore.dev/
 [10]: https://github.com/sigstore/cosign/blob/main/KEYLESS.md
 [11]: https://symfony.com/security
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FFlo-fro%2Fsymfony-cli.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2FFlo-fro%2Fsymfony-cli?ref=badge_large)
